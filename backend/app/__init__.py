@@ -1,0 +1,1 @@
+"""AGRIPrice AI FastAPI application."""

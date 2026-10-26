@@ -1,0 +1,48 @@
+# AgriPrice AI — repository root ignores
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Node / frontend build
+node_modules/
+.npm
+*.log
+
+# IDE & OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Local caches & large data
+.cache/
+datasets/
+
+# Docker local overrides
+docker-compose.override.yml
+
+# ML training scratch (inference pkls in backend/models/ are tracked)
+model-trained-colab-files/*.pkl
+model-trained-colab-files/*.csv
+model-trained-colab-files/*.parquet

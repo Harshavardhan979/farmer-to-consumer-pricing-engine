@@ -1,0 +1,12 @@
+# Colab training exports — do not commit large artifacts
+*.pkl
+*.h5
+*.pt
+*.onnx
+*.csv
+*.parquet
+*.zip
+.checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store

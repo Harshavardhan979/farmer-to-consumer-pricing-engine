@@ -1,0 +1,4 @@
+# Inference artifacts in this folder are tracked intentionally.
+*.tmp
+*.bak
+*~
